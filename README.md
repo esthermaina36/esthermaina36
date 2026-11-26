@@ -7,9 +7,10 @@ Building projects across data analysis, web development, and creative digital ex
 ## 🚀 Projects
 
 1. 🔗[Online Retail Analysis](https://github.com/esthermaina36/online-retail-analysis)
-2. 🔗 **[Cutenterest](https://cutenterest.vercel.app/)**
-3. 🔗 **[BOOKIE](https://bookie-dun-alpha.vercel.app/)**
-4. 🔗 **[Asheria Accessories](https://asheria-accessories.vercel.app/)**
+2. 🔗[Sales analysis](https://github.com/esthermaina36/sales-analysis-project)
+3. 🔗 **[Cutenterest](https://cutenterest.vercel.app/)**
+4. 🔗 **[BOOKIE](https://bookie-dun-alpha.vercel.app/)**
+5. 🔗 **[Asheria Accessories](https://asheria-accessories.vercel.app/)**
 
 
 
