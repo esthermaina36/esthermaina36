@@ -29,11 +29,7 @@ A website project created for an accessories brand, focusing on a clean, elegant
 
 🔗 **[View Project](https://asheria-accessories.vercel.app/)**
 
-###  Wacera Archives
-
-A personal digital archive designed to preserve memories, experiences, thoughts, dreams, books, and songs in a warm and personal space.
-
-🔗 **[View Project](https://wacera-archives-eight.vercel.app/)** 
+###
 
 
 
