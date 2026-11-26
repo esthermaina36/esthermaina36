@@ -6,30 +6,12 @@ Building projects across data analysis, web development, and creative digital ex
 
 ## 🚀 Projects
 
-### Online Retail Analysis
-A data analysis project exploring online retail transactions, customer behavior, products, and revenue using Python, Pandas, Excel, and Power BI.
+1. 🔗**[Online Retail Analysis](https://github.com/esthermaina36/online-retail-analysis)**
+2. 🔗 **[Cutenterest](https://cutenterest.vercel.app/)**
+3. 🔗 **[BOOKIE](https://bookie-dun-alpha.vercel.app/)**
+4. 🔗 **[Asheria Accessories](https://asheria-accessories.vercel.app/)**
 
-🔗 [View Project](https://github.com/esthermaina36/online-retail-analysis)
 
-###  Cutenterest
-
-A cute Pinterest inspired website for discovering and sharing things I love ,from nails and hairstyles to cute outfits and everything in between.
-
-🔗 **[View Project](https://cutenterest.vercel.app/)**
-
-### BOOKIE
-
-A simple book discovery website built and designed to showcase books in a clean and minimal layout.
-
-🔗 **[View Project](https://bookie-dun-alpha.vercel.app/)**
-
-###  Asheria Accessories
-
-A website project created for an accessories brand, focusing on a clean, elegant, and visually appealing shopping experience.
-
-🔗 **[View Project](https://asheria-accessories.vercel.app/)**
-
-###
 
 
 
