@@ -11,6 +11,7 @@ Building projects across data analysis, web development, and creative digital ex
 3. 🔗 **[Cutenterest](https://cutenterest.vercel.app/)**
 4. 🔗 **[BOOKIE](https://bookie-dun-alpha.vercel.app/)**
 5. 🔗 **[Asheria Accessories](https://asheria-accessories.vercel.app/)**
+6. 🔗 **[Cute Gallery](https://my-cute-little-gallery.vercel.app)**
 
 
 
